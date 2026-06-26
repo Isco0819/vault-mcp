@@ -1,0 +1,22 @@
+{
+  "name": "vault-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that reads secrets from OS keychain (keytar) with AES-256-GCM file fallback",
+  "type": "module",
+  "bin": {
+    "vault-mcp": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "optionalDependencies": {
+    "keytar": "^7.9.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
